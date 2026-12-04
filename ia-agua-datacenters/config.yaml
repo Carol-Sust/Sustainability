@@ -27,6 +27,9 @@ era5:
   baseline_period: [1991, 2020]
   recent_period: [2021, 2025]
   heat_threshold_c: 30         # days with max temperature above this count as "hot days"
+  months: [5, 6, 7, 8, 9]      # May-Sep: days above the threshold practically never occur in other months
+  gee_project: "ee-caroltgs27"   # Google Earth Engine Cloud project
+  gee_project: "ee-caroltgs27"   # Google Earth Engine Cloud project
 
 risk_index:
   weights:
