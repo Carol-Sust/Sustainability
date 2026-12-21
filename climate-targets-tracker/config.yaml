@@ -1,0 +1,48 @@
+project:
+  name: climate-targets-tracker
+  start_year: 2015
+
+panel:
+  sectors: [packaging, chemicals, food_beverage, logistics]
+  sector_keywords:
+    packaging: ["packaging", "containers"]
+    chemicals: ["chemical"]
+    food_beverage: ["food", "beverage"]
+    logistics: ["logistics", "freight", "trucking", "transportation"]
+  pilot_size: 5
+
+matching:
+  accept: 95
+  review: 80
+
+sbti:
+  rename_date: "2026-09-24"
+
+events:
+  weights:
+    sbti_validated: 1
+    target_added: 1
+    scope_expanded: 1
+    target_year_advanced: 1
+    target_year_delayed: -1
+    scope_narrowed: -1
+    target_removed: -2
+    sbti_commitment_removed: -0.5
+    base_year_changed: 0
+    status_changed: 0
+    scope_changed: 0
+  revert_window_days: 62
+  mass_change_share: 0.2
+
+extraction:
+  model: claude-sonnet-5-5
+  prompt_version: v1
+  max_pages: 8
+  keywords: ["scope 1", "scope 2", "scope 3", "tco2e", "co2e", "ghg emissions", "market-based", "location-based"]
+
+restatement:
+  ignore_below: 0.005
+  flag_from: 0.05
+
+performance:
+  min_years_since_base: 3

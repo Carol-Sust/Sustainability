@@ -1,0 +1,14 @@
+# Data (raw files have their own licences; the rest is rebuilt by the notebooks)
+data/raw/
+data/interim/
+data/processed/
+*.duckdb
+*.pdf
+# Jupyter
+.ipynb_checkpoints/
+# Python
+__pycache__/
+# Mac
+.DS_Store
+# Secrets
+.env

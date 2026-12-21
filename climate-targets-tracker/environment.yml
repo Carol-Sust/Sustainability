@@ -1,0 +1,24 @@
+name: climate-targets
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+    - pandas
+    - openpyxl
+    - pyarrow
+    - duckdb
+    - pyyaml
+    - rapidfuzz
+    - pymupdf
+    - pydantic
+    - anthropic
+    - python-dotenv
+    - scipy
+    - matplotlib
+    - plotly
+    - streamlit
+    - requests
+    - tqdm
+    - ipykernel
