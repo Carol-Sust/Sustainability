@@ -1,4 +1,4 @@
 company_id,company_name,isin,lei,sector,country,sbti_id,nzt_id,tpi_name,major_ma,pilot,selection_reason
-inbev,AB InBev,BE0974293251,5493008H3828EMEXB082,food_beverage,Belgium,40004643,COM-0490,,,True,SBTi commitment removed
-carlsberg,Carlsberg Group,DK0010181759,5299001O0WJQYB5GYZ19,food_beverage,Denmark,40000306,COM-0153,,,True,net zero year changed in NZT
-heineken,HEINEKEN N.V.,NL0000009165,724500K5PTPSST86UQ23,food_beverage,Netherlands (Kingdom of the),40003821,COM-0006,,,True,"validated target, clean reports"
+inbev,AB InBev,BE0974293251,5493008H3828EMEXB082,food_beverage,Belgium,40004643,COM-0490,,yes,True,"SBTi commitment removed; large acquisition in the period (SABMiller, Oct 2016)"
+carlsberg,Carlsberg Group,DK0010181759,5299001O0WJQYB5GYZ19,food_beverage,Denmark,40000306,COM-0153,,yes,True,"net zero year advanced in NZT (2050 -> 2040, Dec 2021); Britvic acquisition (Jan 2025)"
+heineken,HEINEKEN N.V.,NL0000009165,724500K5PTPSST86UQ23,food_beverage,Netherlands (Kingdom of the),40003821,COM-0006,,no,True,"validated target, clean reports; Distell and Namibia Breweries acquisition (Apr 2023) - check base year recalculation in step 4"
