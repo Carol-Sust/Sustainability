@@ -1,0 +1,81 @@
+sbti_id,sbti_name,sbti_country,nzt_id,nzt_name,nzt_country,score,decision,keep
+40004921,Deutsche Bahn AG,Germany,COM-0290,Deutsche Bank,DEU,92.3,review,no
+40000122,ASR Group International Inc.,United States of America,COM-2130,Amer International Group,CHN,91.4,review,no
+40004914,Atria plc,Finland,COM-0835,Altria,USA,90.9,review,no
+40015376,China Airlines,"Taiwan, Province of China",COM-1564,Hainan Airlines,CHN,89.7,review,no
+40001600,American Packaging Corporation,United States of America,COM-1458,Packaging Corporation of America,USA,89.5,review,no
+40021870,Ysco N.V.,Belgium,COM-0703,Sysco,USA,88.9,review,no
+40017031,UFlex Limited,India,COM-1598,Flex,SGP,88.9,review,no
+40003507,Toly Group International,Malta,COM-0091,Olam International,SGP,88.9,review,no
+40022989,DCOOP,Spain,COM-2178,Coop Group,CHE,88.9,review,no
+40030690,PI Industries Limited,India,COM-0858,PPG Industries,USA,88.9,review,no
+40029474,Inex Group NV,Belgium,COM-0849,Inpex,JPN,88.9,review,no
+40002732,Inex NV,Belgium,COM-0849,Inpex,JPN,88.9,review,no
+40004815,IFCO Systems,Germany,COM-0505,Cisco Systems,USA,88,review,no
+40007730,Oakland International Ltd.,United Kingdom of Great Britain and Northern Ireland,COM-0091,Olam International,SGP,87.2,review,no
+40002639,"Carey International, Inc.",United States of America,COM-2130,Amer International Group,CHN,86.5,review,no
+40015923,Charoen Pokphand Foods Public Company Limited,Thailand,COM-0003,Charoen Pokphand Foods,THA,86.3,review,yes
+40035385,Sesé,Spain,COM-0073,SSE,GBR,85.7,review,no
+40012555,Solina Group Services,France,COM-1132,Sika Services AG,CHE,85.7,review,no
+40005961,Zeon Corporation,Japan,COM-0126,E.ON,DEU,85.7,review,no
+40003080,ANA HOLDINGS INC.,Japan,COM-1119,Aena,ESP,85.7,review,no
+40029214,Cerdia International GmbH,Switzerland,COM-0547,American International Group,USA,85.7,review,no
+40029991,Borges International Group,Spain,COM-0941,Hermès International,FRA,85,review,no
+40021796,National Chemical Company,Ireland,COM-1499,China National Chemical,CHN,85,review,no
+40002217,"Charoen Pokphand Group Co., Ltd.",Thailand,COM-0003,Charoen Pokphand Foods,THA,84.2,review,no
+40007174,COFCO International,Switzerland,COM-0688,Fosun International,CHN,84.2,review,no
+40016437,Thal Industries Corporation Limited,Pakistan,COM-1021,Toray Industries,JPN,83.9,review,no
+40007544,"Kolon Industries, INC.",Republic of Korea,COM-2128,Koch Industries,USA,83.9,review,no
+40005175,Barilla International B.V.,Netherlands (Kingdom of the),COM-1719,Haidilao International Holding,CHN,83.7,review,no
+40011208,International Alexander,Romania,COM-0842,Baxter International,USA,83.7,review,no
+40005364,Zentis Group,Germany,COM-1006,Zoetis,USA,83.3,review,no
+40007507,WALTER GROUP,Austria,COM-1670,Waters,USA,83.3,review,no
+40005752,Thalys,Belgium,COM-0770,Thales,FRA,83.3,review,no
+40008716,Sinova GmbH,Germany,COM-1608,Sonova Holding,CHE,83.3,review,no
+40020492,Krüger Group,Germany,COM-0615,Kroger,USA,83.3,review,no
+40001621,Manucor S.p.A.,Italy,COM-0923,Nucor,USA,83.3,review,no
+40013130,A-Gas International,United Kingdom of Great Britain and Northern Ireland,COM-1944,EFG International,CHE,83.3,review,no
+40034151,COROOS,Netherlands (Kingdom of the),COM-1869,Cronos Group,CAN,83.3,review,no
+40008483,Ferrero International S.A.,Luxembourg,COM-0941,Hermès International,FRA,82.9,review,no
+40007397,"Sumitomo Seika Chemicals Company, Limited.",Japan,COM-1082,Sumitomo Chemical Co,JPN,82.9,review,no
+40011533,"DRB Industrial Co., Ltd.",Republic of Korea,COM-0491,Industrial Bank,CHN,82.8,review,no
+40002405,An Post,Ireland,COM-0499,Japan Post Holdings Co,JPN,82.4,review,no
+40000086,"Kemin Industries, Inc.",United States of America,COM-2197,Medline Industries,USA,82.4,review,no
+40002709,Continental Carbon Company,United States of America,COM-1544,Arca Continental,MEX,82.4,review,no
+40003674,Group IMV Technologies,France,COM-0956,Lumen Technologies,USA,82.4,review,no
+40006321,Nature's Management,Netherlands (Kingdom of the),COM-0269,Waste Management,USA,82.4,review,no
+40041582,TREIBACHER INDUSTRIE AG,Austria,COM-0189,Reliance Industries,IND,82.1,review,no
+40008041,Heiploeg International B.V.,Netherlands (Kingdom of the),COM-1944,EFG International,CHE,82.1,review,no
+40035170,Cold Chain Technologies,United States of America,COM-1004,HCL Technologies,IND,82.1,review,no
+40014062,Archroma International Ltd,Switzerland,COM-0547,American International Group,USA,81.8,review,no
+40002481,Beaulieu International Group,Belgium,COM-0053,International Airlines,GBR,81.8,review,no
+40002109,"JAS Worldwide, Inc.",United States of America,COM-0968,Otis Worldwide,USA,81.5,review,no
+40009566,Transcontinental Inc.,Canada,COM-0309,Continental AG,DEU,81.5,review,no
+40029785,Jost Chemical Company,United States of America,COM-1254,Lotte Chemical,KOR,81.5,review,no
+40009679,"Pyxus International, INC",United States of America,COM-2460,International Holding Company,ARE,81.2,review,no
+40005428,Croda International Plc,United Kingdom of Great Britain and Northern Ireland,COM-2460,International Holding Company,ARE,81.2,review,no
+40012613,Eurostar International Ltd,United Kingdom of Great Britain and Northern Ireland,COM-0941,Hermès International,FRA,81,review,no
+40010289,Teknikum Group Ltd.,Finland,COM-1590,Ternium,LUX,80,review,no
+40008725,TATA CHEMICALS LIMITED,India,COM-1201,Eastman Chemical,USA,80,review,no
+40015030,VR Group,Finland,COM-1279,NVR,USA,80,review,no
+40029457,Dawn Foods,Netherlands (Kingdom of the),COM-1857,Dali Foods Group,CHN,80,review,no
+40027095,Alltrista,United States of America,COM-0835,Altria,USA,80,review,no
+40029259,Unidex,Netherlands (Kingdom of the),COM-1880,IDEX,USA,80,review,no
+40011747,Takasago International Corporation,Japan,COM-0347,Yara International ASA,NOR,80,review,no
+40002952,Valio Ltd.,Finland,COM-0030,Valeo,FRA,80,review,no
+40020759,FM,Malaysia,COM-1716,FMC,USA,80,review,no
+40039530,SNF,France,COM-0908,S.F. Holding,CHN,80,review,no
+40009894,SIG,Switzerland,COM-1455,SG Holdings,JPN,80,review,no
+40008985,ARGEA Spa,Italy,COM-0866,Ageas,BEL,80,review,no
+40012181,Geia Group,Denmark,COM-0358,Gecina,FRA,80,review,no
+40008484,Arla Foods,Denmark,COM-1857,Dali Foods Group,CHN,80,review,no
+40031870,PANIKE SA,Portugal,COM-0089,Nike,USA,80,review,no
+40018585,Arma,Egypt,COM-1479,ARKEMA,FRA,80,review,no
+40025799,DFDS A/S,Denmark,COM-1037,DSV A/S,DNK,80,review,no
+40002787,Mars Incorporated,United States of America,COM-0624,MasterCard Incorporated,USA,80,review,no
+40005448,DP World FZE,United Arab Emirates,COM-0933,DP World,ARE,80,review,yes
+40009009,ASTM S.p.A.,Italy,COM-0411,Alstom,FRA,80,review,no
+40013744,FEVISA,Mexico,COM-0014,Visa,USA,80,review,no
+40008874,AGROMARK,Spain,COM-1471,Aramark,USA,80,review,no
+40008182,GZ Industries Limited,Nigeria,COM-1204,Grasim Industries,IND,80,review,no
+40006888,SATS Ltd.,Singapore,COM-0431,Santos,AUS,80,review,no
