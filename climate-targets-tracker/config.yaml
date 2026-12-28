@@ -9,7 +9,7 @@ panel:
     chemicals: ["chemical"]
     food_beverage: ["food", "beverage"]
     logistics: ["logistics", "freight", "trucking", "transportation"]
-  pilot_size: 5
+  pilot_size: 3
 
 matching:
   accept: 95
@@ -46,3 +46,29 @@ restatement:
 
 performance:
   min_years_since_base: 3
+  
+ai_footprint:
+  # Energy per LLM call (one report = one call), in Wh. ASSUMPTIONS, not measurements:
+  # Anthropic does not publish energy per request. See sources.
+  wh_per_call:
+    low: 0.83
+    central: 2.9
+    high: 6.5
+  scale_by_tokens: false          # the published figures do not state their token count
+  reference_tokens: null
+  grid_gco2e_per_kwh:
+    low: 125
+    central: 290
+    high: 455
+  water_ml_per_wh:                # on site + to generate the electricity
+    low: 1.08
+    high: 4.13
+  sources:
+    - "wh_per_call.low: 0.83 Wh, third-party estimate per conversation for Claude Sonnet 5 (Projet Celsius, Sep 2026); not Sonnet 5.5"
+    - "wh_per_call.central: 2.9 Wh, OpenAI mean query, ChatGPT and Codex, July 2026 (OpenAI, Inference Water and Energy Use, 9 Dec 2026)"
+    - "wh_per_call.high: 6.5 Wh, own calculation: 14,700 input and 1,300 output tokens per report x 0.32 / 0.96 Wh per 1,000 tokens + 10% overhead (coefficients from Ketan Joshi, LinkedIn, 2026)"
+    - "grid.low: 125 g/kWh, implied by Google median prompt, 0.03 gCO2e / 0.24 Wh, market-based (Google, Aug 2025)"
+    - "grid.high: 455 g/kWh, implied by OpenAI median US query, 0.15 gCO2e / 0.33 Wh (OpenAI, 9 Dec 2026)"
+    - "grid.central: 290 g/kWh, midpoint of low and high (not a source)"
+    - "water.low: 1.08 mL/Wh, implied by Google median prompt, 0.26 mL / 0.24 Wh, data-centre water only (Google, Aug 2025)"
+    - "water.high: 4.13 mL/Wh, implied by OpenAI mean query, (0.97 mL on site + 11 mL for electricity, US only) / 2.9 Wh (OpenAI, 9 Dec 2026)"                  # one line per value: "wh_per_call.low: <source, date>"

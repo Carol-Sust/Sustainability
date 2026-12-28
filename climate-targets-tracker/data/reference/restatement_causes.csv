@@ -1,0 +1,4 @@
+company_id,fiscal_year,scope,scope2_method,prev_report,report_year,change,cause,page
+heineken,2023,scope_2,market,2023.0,2024,0.34,,
+heineken,2023,scope_3_total,n/a,2023.0,2024,-0.07898838197789743,,
+inbev,2023,scope_3_total,n/a,2023.0,2024,999999.0000000001,,
