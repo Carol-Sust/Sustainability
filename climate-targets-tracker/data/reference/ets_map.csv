@@ -1,0 +1,32 @@
+company_id,installation_id,registry,names,verified_2024,keep
+inbev,BE_225,BE,225 InBev Belgium Jupille | InBev Belgium Jupille,16534,yes
+inbev,BE_224,BE,224 InBev Belgium Leuven | InBev Belgium Leuven,23141,yes
+inbev,DE_830,DE,Brauerei Beck & Co. GmbH | Beck's Kesselhaus-0001,17503,yes
+inbev,GB_1092,GB,Inbev Magor | Magor Brewery,,no
+inbev,GB_1056,GB,Inbev UK | Samlesbury Brewery,,no
+carlsberg,DK_293,DK,Carlsberg A/S | Carlsberg A/S,,yes
+carlsberg,DK_294,DK,Carlsberg | Carlsberg Danmark A/S,6431,yes
+carlsberg,FR_834,FR,Centrale des fluides K2 | KRONENBOURG Brasserie d'Obernai,16161,yes
+carlsberg,GB_893,GB,Carlsberg UK Leeds | Carlsberg UK LTD,,no
+carlsberg,GB_1040,GB,Carlsberg Northampton Trading | Carlsberg UK Ltd - Northampton Brewery,,no
+carlsberg,IT_101,IT,Operator Account | Carlsberg Stabilimento di Induno Olona,,yes
+heineken,CZ_51,CZ,Heineken - Královský pivovar Krušovice | Heineken - Královský pivovar Krušovice,,yes
+heineken,ES_858,ES,"Heineken España, S.A. - Nueva Fábrica de Sevilla | Heineken España, S.A. - Nueva Fábrica de Sevilla",5533,yes
+heineken,ES_983,ES,"Heineken España, S.A. - Quart de Poblet | Heineken España, S.A. - Quart de Poblet",6958,yes
+heineken,ES_1024,ES,"Heineken España, S.A. - San Sebastián de los Reyes | Heineken España, S.A. - San Sebastián de los Reyes",4188,yes
+heineken,FR_603,FR,BRASSERIE HEINEKEN Marseille | HEINEKEN ENTREPRISE SAS Marseille,,yes
+heineken,FR_950,FR,BRASSERIE HEINEKEN Mons en Baroeul | HEINEKEN ENTREPRISE SAS Mons en Baroeul,7974,yes
+heineken,FR_845,FR,BRASSERIE HEINEKEN Schiltigheim | HEINEKEN ENTREPRISE SAS Schiltigheim,,yes
+heineken,GB_891,GB,HEINEKEN UK - Bulmers Cider Mill | Bulmers Cider Mills,,no
+heineken,GB_928,GB,"HEINEKEN UK - John Smiths Brewery | John Smith's Brewery, Tadcaster",,no
+heineken,GB_1125,GB,HEINEKEN UK - Ledbury Mill | Ledbury Cider Mill & Drinks Manufacturing Facility,,no
+heineken,GB_927,GB,"HEINEKEN UK - Manchester Brewery | Royal Brewery, Manchester",,no
+heineken,HR_206102,HR,HEINEKEN HRVATSKA | Kotlovnica ''Karlovačka pivovara'',2930,yes
+heineken,IT_730,IT,Operator Account | HEINEKEN ITALIA S.p.A. stabiimento di COMUN NUOVO,8721,yes
+heineken,NL_194,NL,WKC Heineken | Essent WKC Heineken,,yes
+heineken,NL_70,NL,"Heineken Netherlands Supply B.V., brouwerij Zoeterwoude | Heineken Nederland B.V., brouwerij Zoeterwoude",32872,yes
+heineken,NL_69,NL,"Heineken Netherlands Supply B.V., locatie Den Bosch | Heineken Nederland B.V., locatie Den Bosch",7637,yes
+heineken,PL_309,PL,Kotłownia Grupa Żywiec - Żywiec | KOTŁOWNIA GRUPA ŻYWIEC - ŻYWIEC,10881,yes
+heineken,PT_137,PT,"SCC-Sociedade Central de Cervejas e Bebidas, S.A. | SCC-Sociedade Central de Cervejas e Bebidas, S.A.",13699,yes
+heineken,SK_56,SK,"Heineken Slovensko, a.s. | Plynová kotolňa prevádzky, Nová kotolňa",,yes
+heineken,SK_203671,SK,"Heineken Slovensko Sladovne,a.s. | Sušiarne poľnohosp. a potravin. produktov - sladu",,yes
