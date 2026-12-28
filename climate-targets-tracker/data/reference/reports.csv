@@ -1,0 +1,10 @@
+company_id,report_year,url,file_name,manual_minutes,review_minutes,sha256,n_pages,accessed
+broadcom,2025,https://docs.broadcom.com/doc/corporate-responsibility-report,broadcom_2025.pdf,7.5,,ab6da34a1520b03a22952a6cff2408cdeb2de2bff5163d4d92252a66111b43a0,65,2026-12-28
+broadcom,2024,https://www.sustainabilityreports.com/broadcom/2024/corporate-responsibility-report,broadcom_2024.pdf,,,577e8f6d967e5c98c6a9e1f561c9d87ff7982c8d74fddbfecc011dff4a427361,64,2026-12-28
+broadcom,2023,https://wikirate-production-storage.fra1.cdn.digitaloceanspaces.com/files/19580133/48795130.pdf,broadcom_2023pdf,,,64f4ae4e5c99d17ecf04d54c0c337670d680861b85c315bbe1f9aac4a6149504,56,2026-12-28
+fujitsu,2025,https://global.fujitsu/-/media/Project/Fujitsu/Fujitsu-HQ/sustainability/databook-2026/fujitsudatabook2026-03-en.pdf?sc_lang=en-001,fujitsu_2025.pdf,5.6,,53c4c998e319e848597f822da9d6c6bec857860e86ce06161413d69ca3477483,108,2026-12-28
+fujitsu,2024,https://global.fujitsu/-/media/Project/Fujitsu/Fujitsu-HQ/sustainability/databook-2025/fujitsudatabook2025-0503-en.pdf,fujitsu_2024.pdf,,,265ea32b050ce684b25d06f080b8d9bde626f57347216f4980d771dabc6e7997,110,2026-12-28
+fujitsu,2023,https://global.fujitsu/-/media/Project/Fujitsu/Fujitsu-HQ/sustainability/reports/2024/fujitsudatabook2024-0503-en.pdf?sc_lang=en-001,fujitsu_2023.pdf,,,ac38cb36fd547d10111d669c421db4be514ec7e4fe4d214efe2f8b711499b99e,148,2026-12-28
+infineon,2025,https://www.infineon.com/assets/row/public/documents/corporate/company/sustainability/sustainability-at-infineon.pdf,infineon_2025.pdf,5.6,,b838a7142c4386c1d827ac716c350ed44f4cce81cc681b7c42355bda61c0b036,120,2026-12-28
+infineon,2024,https://www.infineon.com/assets/row/public/documents/corporate/investors/annual-reports/2024/2024-sustainability-at-infineon-v01-00-en.pdf,infineon_2024.pdf,,,65e5d9e70819b8c1c696d3ab698e5bb6cbc4220da95914798e28717d0fb5cf04,81,2026-12-28
+infineon,2023,https://www.infineon.com/assets/row/public/documents/corporate/investors/annual-reports/2023/2023-sustainability-at-infineon-v01-00-en.pdf,infineon_2023.pdf,,,aafad5332525b2638d0b57f62703e47fa745656b37e03fc9a74c890b27ee5f07,78,2026-12-28

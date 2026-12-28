@@ -36,7 +36,7 @@ events:
 extraction:
   model: claude-sonnet-5-5
   prompt_version: v1
-  max_pages: 8
+  max_pages: 12
   keywords: ["scope 1", "scope 2", "scope 3", "tco2e", "co2e", "ghg emissions", "market-based", "location-based"]
 
 restatement:

@@ -1,0 +1,5 @@
+company_id,fiscal_year,scope,scope2_method,prev_report,report_year,change,cause,page
+fujitsu,2020,scope_1,n/a,2024,2025,0.15384615384615385,extraction_error,29
+fujitsu,2020,scope_2,market,2024,2025,0.082164329,extraction_error,29
+fujitsu,2020,scope_3_total,n/a,2023,2024,0.369512686,extraction_error,29
+fujitsu,2020,scope_3_total,n/a,2024,2025,-0.269813263,extraction_error,29
