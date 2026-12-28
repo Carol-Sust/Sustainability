@@ -1,4 +1,4 @@
 company_id,company_name,isin,lei,sector,country,sbti_id,nzt_id,major_ma,pilot,selection_reason
-broadcom,Broadcom Inc.,US11135F1012,549300WV6GIDOZJTV909,tech,United States of America,40004565,COM-0569,,True,large gap between market- and location-based Scope 2
-infineon-technologies,Infineon Technologies AG,DE0006231004,TSI2PJM6EPETEQ4X1U25,tech,Germany,40002035,COM-0322,,True,"validated target, clean reports"
-microsoft,Microsoft Corporation,US5949181045,INR2EJN1ERAN0W5ZP974,tech,United States of America,40005011,COM-0136,,True,target changed in SBTi or NZT
+broadcom,Broadcom Inc.,US11135F1012,549300WV6GIDOZJTV909,tech,United States of America,40004565,COM-0569,,True,large acquisition (VMware); SBTi near-term commitment expired
+fujitsu,Fujitsu Limited,JP3818000006,3538000246DHJLRTUZ24,tech,Japan,40002712,COM-0271,,True,targets changed in NZT (net zero 2050 -> 2040; interim 2030 -> 2025); SBTi absolute Scope 1+2 target
+infineon-technologies,Infineon Technologies AG,DE0006231004,TSI2PJM6EPETEQ4X1U25,tech,Germany,40002035,COM-0322,,True,"validated target, clean reports, possible EU ETS sites"
