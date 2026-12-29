@@ -1,31 +1,35 @@
-company_id,fiscal_year,scope,scope2_method,prev_report,report_year,change,cause,page
-adobe,2024,scope_2,location,2024.0,2025,-0.11360907482305359,,
-adobe,2024,scope_2,market,2024.0,2025,-0.8408835833078258,,
-advanced-micro-devices,2023,scope_3_total,n/a,2024.0,2025,0.06221561502067568,,
-alphabet,2019,scope_1,n/a,2024.0,2025,-0.2026862026862027,,
-alphabet,2019,scope_2,market,2024.0,2025,-0.05706424213422658,,
-alphabet,2019,scope_3_total,n/a,2024.0,2025,0.061564245810055866,,
-alphabet,2020,scope_1,n/a,2024.0,2025,-0.1003584229390681,,
-alphabet,2020,scope_3_total,n/a,2024.0,2025,0.08082368082368083,,
-alphabet,2021,scope_1,n/a,2024.0,2025,-0.10140405616224649,,
-alphabet,2021,scope_3_total,n/a,2024.0,2025,0.08096837715741921,,
-alphabet,2022,scope_3_total,n/a,2024.0,2025,0.08178598261242889,,
-alphabet,2023,scope_1,n/a,2024.0,2025,-0.05415617128463476,,
-alphabet,2023,scope_3_total,n/a,2024.0,2025,0.07068741893644617,,
-alphabet,2024,scope_2,market,2024.0,2025,-0.05246641168971266,,
-alphabet,2024,scope_3_total,n/a,2024.0,2025,0.07583174313448934,,
-arrow-electronics,2024,scope_3_total,n/a,2024.0,2025,0.21164335635961842,,
-asml,2019,scope_2,location,2024.0,2025,0.21379310344827587,,
-canon,2022,scope_3_total,n/a,2024.0,2025,-0.07507288629737609,,
-canon,2023,scope_3_total,n/a,2024.0,2025,-0.07692307692307693,,
-compal-electronics,2023,scope_1,n/a,2024.0,2025,0.06384604339640389,,
-compal-electronics,2023,scope_2,location,2024.0,2025,0.3415935612470108,,
-compal-electronics,2023,scope_2,market,2024.0,2025,0.610315887845813,,
-compal-electronics,2024,scope_1,n/a,2024.0,2025,0.06659544579502577,,
-compal-electronics,2024,scope_2,location,2024.0,2025,0.27176685172069803,,
-compal-electronics,2024,scope_2,market,2024.0,2025,0.4324251715619855,,
-hon-hai-precision,2023,scope_1,n/a,2024.0,2025,0.6324783448901885,,
-ingram-micro,2024,scope_2,market,2024.0,2025,-0.06360125512913348,,
-jabil,2024,scope_3_total,n/a,2024.0,2025,0.40663242692641255,,
-nvidia,2024,scope_1,n/a,2024.0,2025,-0.25294216543375925,,
-nvidia,2025,scope_1,n/a,2024.0,2025,-0.30149783817171094,,
+company_id,fiscal_year,scope,scope2_method,prev_report,report_year,change,cause,page,note
+adobe,2024,scope_2,location,2024.0,2025,-0.11360907482305359,extraction_error,143,"2025 CDP reports only FY2025 (year end 28 Nov 2025); the LLM labelled 56,105 and 3,119 as FY2024. FY2024 is 63,296 / 19,602 (2024 report p134)"
+adobe,2024,scope_2,market,2024.0,2025,-0.8408835833078258,extraction_error,143,"2025 CDP reports only FY2025 (year end 28 Nov 2025); the LLM labelled 56,105 and 3,119 as FY2024. FY2024 is 63,296 / 19,602 (2024 report p134)"
+advanced-micro-devices,2023,scope_3_total,n/a,2024.0,2025,0.06221561502067568,methodology,100,"values in italics are adjusted data; emission factors updated every year (note lxiii, p121) and new supplier data approach (p98)"
+alphabet,2019,scope_1,n/a,2024.0,2025,-0.2026862026862027,methodology,89,2025 recalculation under the GHG Protocol policy: methodology changes and better data
+alphabet,2019,scope_2,market,2024.0,2025,-0.05706424213422658,methodology,89,2025 recalculation under the GHG Protocol policy: methodology changes and better data
+alphabet,2019,scope_3_total,n/a,2024.0,2025,0.061564245810055866,methodology,89,2025 recalculation under the GHG Protocol policy: methodology changes and better data
+alphabet,2020,scope_1,n/a,2024.0,2025,-0.1003584229390681,methodology,89,2025 recalculation under the GHG Protocol policy: methodology changes and better data
+alphabet,2020,scope_3_total,n/a,2024.0,2025,0.08082368082368083,methodology,89,2025 recalculation under the GHG Protocol policy: methodology changes and better data
+alphabet,2021,scope_1,n/a,2024.0,2025,-0.10140405616224649,methodology,89,2025 recalculation under the GHG Protocol policy: methodology changes and better data
+alphabet,2021,scope_3_total,n/a,2024.0,2025,0.08096837715741921,methodology,89,2025 recalculation under the GHG Protocol policy: methodology changes and better data
+alphabet,2022,scope_3_total,n/a,2024.0,2025,0.08178598261242889,methodology,89,2025 recalculation under the GHG Protocol policy: methodology changes and better data
+alphabet,2023,scope_1,n/a,2024.0,2025,-0.05415617128463476,methodology,89,2025 recalculation under the GHG Protocol policy: methodology changes and better data
+alphabet,2023,scope_3_total,n/a,2024.0,2025,0.07068741893644617,methodology,89,2025 recalculation under the GHG Protocol policy: methodology changes and better data
+alphabet,2024,scope_2,market,2024.0,2025,-0.05246641168971266,methodology,89,2025 recalculation under the GHG Protocol policy: methodology changes and better data
+alphabet,2024,scope_3_total,n/a,2024.0,2025,0.07583174313448934,methodology,89,2025 recalculation under the GHG Protocol policy: methodology changes and better data
+arrow-electronics,2024,scope_3_total,n/a,2024.0,2025,0.21164335635961842,error_correction,79,"Scope 3 restated: non-trade spend removed from Cat 1, ECS data added, Cat 7 overstatement fixed"
+asml,2019,scope_2,location,2024.0,2025,0.21379310344827587,not_stated,175,"footnote 1: baseline location-based Scope 2 revised from 145 to 176 kt, no reason given"
+canon,2022,scope_3_total,n/a,2024.0,2025,-0.07507288629737609,methodology,24,data from 2022 onward recalculated with the 2025 calculation method
+canon,2023,scope_3_total,n/a,2024.0,2025,-0.07692307692307693,methodology,24,data from 2022 onward recalculated with the 2025 calculation method
+compal-electronics,2023,scope_1,n/a,2024.0,2025,0.06384604339640389,extraction_error,116,same values as the 2024 report on p116 (same boundary); the LLM read the consolidated-boundary table on p117
+compal-electronics,2023,scope_2,location,2024.0,2025,0.3415935612470108,extraction_error,116,same values as the 2024 report on p116 (same boundary); the LLM read the consolidated-boundary table on p117
+compal-electronics,2023,scope_2,market,2024.0,2025,0.610315887845813,extraction_error,116,same values as the 2024 report on p116 (same boundary); the LLM read the consolidated-boundary table on p117
+compal-electronics,2024,scope_1,n/a,2024.0,2025,0.06659544579502577,extraction_error,116,same values as the 2024 report on p116 (same boundary); the LLM read the consolidated-boundary table on p117
+compal-electronics,2024,scope_2,location,2024.0,2025,0.27176685172069803,extraction_error,116,same values as the 2024 report on p116 (same boundary); the LLM read the consolidated-boundary table on p117
+compal-electronics,2024,scope_2,market,2024.0,2025,0.4324251715619855,extraction_error,116,same values as the 2024 report on p116 (same boundary); the LLM read the consolidated-boundary table on p117
+hon-hai-precision,2023,scope_1,n/a,2024.0,2025,0.6324783448901885,not_stated,94,"2024 report total 158,108 looks like a typo (parent 11,550 + subsidiaries 256,558 = 268,108); 2025 report shows 258,108, no explanation"
+ingram-micro,2024,scope_2,market,2024.0,2025,-0.06360125512913348,methodology,61,2024 restated for refinements to energy data and emission factors
+jabil,2024,scope_3_total,n/a,2024.0,2025,0.40663242692641255,methodology,69,FY2024 Cat 1 updated with supplier survey data
+nvidia,2024,scope_1,n/a,2024.0,2025,-0.25294216543375925,methodology,30,improved data collection and calculation methodology (note below the table)
+nvidia,2025,scope_1,n/a,2024.0,2025,-0.30149783817171094,methodology,30,improved data collection and calculation methodology (note below the table)
+microsoft,2020,scope_3_total,n/a,2024.0,2025,0.0585792,methodology,3,"footnotes: SLA methodology, supplier coefficients, residual factors; some categories also adjusted for the Activision Blizzard acquisition"
+microsoft,2021,scope_3_total,n/a,2024.0,2025,0.0576016,methodology,3,"footnotes: SLA methodology, supplier coefficients, residual factors; some categories also adjusted for the Activision Blizzard acquisition"
+microsoft,2022,scope_3_total,n/a,2024.0,2025,0.0519603,methodology,3,"footnotes: SLA methodology, supplier coefficients, residual factors; some categories also adjusted for the Activision Blizzard acquisition"
+microsoft,2024,scope_3_total,n/a,2024.0,2025,0.0759577,methodology,3,"footnotes: SLA methodology, supplier coefficients, residual factors; some categories also adjusted for the Activision Blizzard acquisition"
