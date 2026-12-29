@@ -1,13 +1,89 @@
 company_id,event_date,source,event_type,old_value,new_value,confirmed,note
+adobe,2017-01-01,nzt,base_year_changed,,2015,no,part of a target added or a field filled in on the same date (not a separate event)
+adobe,2019-12-01,nzt,base_year_changed,2015,,no,"field emptied: headline switch or field gap, not a weaker target"
+adobe,2025-09-01,nzt,base_year_changed,,2022,no,part of a target added or a field filled in on the same date (not a separate event)
+adobe,2017-01-01,nzt,reduction_pct_changed,,25.0,no,part of a target added or a field filled in on the same date (not a separate event)
+adobe,2019-12-01,nzt,reduction_pct_changed,25.0,,no,"field emptied: headline switch or field gap, not a weaker target"
+adobe,2025-09-01,nzt,reduction_pct_changed,,42.0,no,part of a target added or a field filled in on the same date (not a separate event)
+adobe,2017-01-01,nzt,status_changed,no target,emissions reduction target,no,oscillation: value reverts within 2 years (data artefact)
+adobe,2019-12-01,nzt,status_changed,emissions reduction target,no target,no,oscillation: value reverts within 2 years (data artefact)
+adobe,2025-09-01,nzt,status_changed,no target,emissions reduction target,no,status label only (the target change itself is a separate event)
+adobe,2017-01-01,nzt,target_added,,2025,yes,new target in NZT
+adobe,2019-12-01,nzt,target_removed,2025,,yes,target dropped before its year: confirm in report
+adobe,2025-09-01,nzt,target_added,,2030,yes,new target in NZT
+adobe,2017-01-01,nzt,status_changed,no target | ,no target | in corporate strategy,no,status label only (the target change itself is a separate event)
+adobe,2024-02-01,nzt,status_changed,no target | in corporate strategy,net zero | in corporate strategy,no,status label only (the target change itself is a separate event)
+adobe,2017-01-01,nzt,target_removed,2035,,yes,target dropped before its year: confirm in report
+adobe,2024-02-01,nzt,target_added,,2050,yes,new target in NZT
+advanced-micro-devices,2021-11-01,nzt,target_removed,2025,,yes,target dropped before its year: confirm in report
+advanced-micro-devices,2025-09-01,nzt,target_added,,2022,no,target year already reached when added (historic target)
+alphabet,2022-01-01,nzt,base_year_changed,,2019,no,part of a target added or a field filled in on the same date (not a separate event)
+alphabet,2017-01-01,nzt,status_changed,climate neutral | in corporate strategy,carbon neutral(ity) | in corporate strategy,no,status label only (the target change itself is a separate event)
+alphabet,2020-01-01,nzt,status_changed,carbon neutral(ity) | in corporate strategy,net zero | in corporate strategy,no,status label only (the target change itself is a separate event)
+alphabet,2016-01-01,nzt,target_year_delayed,2015,2016,no,"expired-replaced: old target year already reached, new target set"
+alphabet,2017-01-01,nzt,target_year_delayed,2016,2017,no,"expired-replaced: old target year already reached, new target set"
+alphabet,2018-01-01,nzt,target_year_delayed,2017,2018,no,"expired-replaced: old target year already reached, new target set"
+alphabet,2019-01-01,nzt,target_year_delayed,2018,2019,no,"expired-replaced: old target year already reached, new target set"
+alphabet,2020-01-01,nzt,target_year_delayed,2019,2030,no,"expired-replaced: old target year already reached, new target set"
+apple,2016-01-01,nzt,target_added,,2030,yes,new target in NZT
+apple,2017-01-01,nzt,target_removed,2030,,no,target disappears and reappears later in NZT (data gap)
+apple,2025-09-01,nzt,base_year_changed,,2015,no,part of a target added or a field filled in on the same date (not a separate event)
+apple,2020-01-01,nzt,status_changed,no target | in corporate strategy,carbon neutral(ity) | in corporate strategy,no,status label only (the target change itself is a separate event)
+apple,2020-01-01,nzt,target_added,,2030,no,"same target reappears in NZT (data gap, not a new target)"
+arrow-electronics,2021-01-01,nzt,base_year_changed,,2021,no,part of a target added or a field filled in on the same date (not a separate event)
+arrow-electronics,2022-08-01,nzt,base_year_changed,2021,2023,no,"expired-replaced: old target year already reached, new target set"
+arrow-electronics,2024-06-01,nzt,base_year_changed,2023,2022,no,"1-year shift: fiscal-year notation, not a real change"
+arrow-electronics,2021-01-01,nzt,reduction_pct_changed,,10.0,no,part of a target added or a field filled in on the same date (not a separate event)
+arrow-electronics,2021-01-01,nzt,status_changed,no target | ,emissions reduction target | in corporate strategy,no,status label only (the target change itself is a separate event)
+arrow-electronics,2021-01-01,nzt,target_added,,2022,yes,new target in NZT
+arrow-electronics,2022-08-01,nzt,target_year_delayed,2022,2025,no,"expired-replaced: old target year already reached, new target set"
+asml,2021-01-01,nzt,status_changed,no target,other,no,status label only (the target change itself is a separate event)
+asml,2022-11-01,nzt,status_changed,other,net zero or similar,no,status label only (the target change itself is a separate event)
+asml,2022-11-01,nzt,target_added,,2025,no,"same target reappears in NZT (data gap, not a new target)"
+asml,2019-01-01,nzt,status_changed,no target | in corporate strategy,carbon neutral(ity) | in corporate strategy,no,status label only (the target change itself is a separate event)
+asml,2021-01-01,nzt,status_changed,carbon neutral(ity) | in corporate strategy,net zero | in corporate strategy,no,status label only (the target change itself is a separate event)
+asml,2019-01-01,nzt,target_added,,2025,yes,new target in NZT
+asml,2021-01-01,nzt,target_year_delayed,2025,2040,no,headline switch to net zero / long-term target
 broadcom,2021-11-01,nzt,base_year_changed,,2021,no,part of target_added on the same date (not a separate event)
 broadcom,2021-11-01,nzt,reduction_pct_changed,,38.0,no,part of target_added on the same date (not a separate event)
-broadcom,2026-12-23,nzt,scope_changed,,1+2,no,field gap: scope only filled in the 2026-12-23 snapshot
-broadcom,2026-12-24,nzt,scope_changed,1+2,,no,field gap: scope only filled in the 2026-12-23 snapshot
-broadcom,2021-11-01,nzt,status_changed,no target | in corporate strategy,emissions reduction target | in corporate strategy,no,part of target_added on the same date (not a separate event)
-broadcom,2026-12-24,nzt,status_changed,emissions reduction target | in corporate strategy,emissions reduction target | ,no,status label only: empty in the 2026-12-24 snapshot
 broadcom,2021-11-01,nzt,target_added,,2030,yes,first target: -38% by 2030 vs 2021
+canon,2020-01-01,nzt,base_year_changed,,2008,no,part of a target added or a field filled in on the same date (not a separate event)
+canon,2025-09-01,nzt,base_year_changed,2008,2022,yes,rebaselined: confirm reason in report
+canon,2020-01-01,nzt,reduction_pct_changed,,50.0,no,part of a target added or a field filled in on the same date (not a separate event)
+canon,2025-09-01,nzt,ambition_reduced,50.0,42.0,no,not comparable: base year or target year changed at the same time
+canon,2020-01-01,nzt,status_changed,other,emissions reduction target,no,status label only (the target change itself is a separate event)
+canon,2020-01-01,nzt,target_added,,2030,yes,new target in NZT
+canon,2020-01-01,nzt,base_year_changed,2008,,no,"field emptied: headline switch or field gap, not a weaker target"
+canon,2025-09-01,nzt,base_year_changed,,2022,no,part of a target added or a field filled in on the same date (not a separate event)
+canon,2020-01-01,nzt,reduction_pct_changed,50.0,,no,"field emptied: headline switch or field gap, not a weaker target"
+canon,2020-01-01,nzt,status_changed,emissions reduction target | in corporate strategy,net zero | in corporate strategy,no,status label only (the target change itself is a separate event)
+canon,2020-01-01,nzt,target_year_delayed,2030,2050,no,headline switch to net zero / long-term target
+capgemini,2021-11-01,nzt,target_added,,2025,yes,new target in NZT
+capgemini,2024-10-01,nzt,target_year_delayed,2025,2030,yes,real change in NZT history: confirm in report
+capgemini,2021-11-01,nzt,target_year_delayed,2030,2040,yes,real change in NZT history: confirm in report
+cdw,2023-06-01,nzt,base_year_changed,,2022,no,part of a target added or a field filled in on the same date (not a separate event)
+cdw,2023-06-01,nzt,status_changed,no target,other,no,status label only (the target change itself is a separate event)
+cdw,2023-06-01,nzt,target_added,,2028,yes,new target in NZT
+cdw,2023-06-01,nzt,reduction_pct_changed,,42.0,no,part of a target added or a field filled in on the same date (not a separate event)
+cdw,2023-06-01,nzt,status_changed,no target | ,emissions reduction target | in corporate strategy,no,status label only (the target change itself is a separate event)
+cdw,2023-06-01,nzt,target_added,,2030,yes,new target in NZT
+cisco-systems,2025-09-01,nzt,base_year_changed,,2019,no,part of a target added or a field filled in on the same date (not a separate event)
+cisco-systems,2025-09-01,nzt,reduction_pct_changed,,30.0,no,part of a target added or a field filled in on the same date (not a separate event)
+cisco-systems,2021-10-01,nzt,status_changed,no target,net zero or similar,no,status label only (the target change itself is a separate event)
+cisco-systems,2025-09-01,nzt,status_changed,net zero or similar,emissions reduction target,no,status label only (the target change itself is a separate event)
+cisco-systems,2021-10-01,nzt,target_added,,2025,yes,new target in NZT
+cisco-systems,2025-09-01,nzt,target_year_delayed,2025,2030,no,"expired-replaced: old target year already reached, new target set"
+cisco-systems,2021-10-01,nzt,base_year_changed,2007,,no,"field emptied: headline switch or field gap, not a weaker target"
+cisco-systems,2018-01-01,nzt,ambition_increased,40.0,60.0,no,"expired-replaced: old target year already reached, new target set"
+cisco-systems,2021-10-01,nzt,reduction_pct_changed,60.0,,no,"field emptied: headline switch or field gap, not a weaker target"
+cisco-systems,2021-10-01,nzt,status_changed,emissions reduction target | achieved (self-declared),net zero | declaration / pledge,no,status label only (the target change itself is a separate event)
+cisco-systems,2022-02-01,nzt,status_changed,net zero | declaration / pledge,net zero | in corporate strategy,no,status label only (the target change itself is a separate event)
+cisco-systems,2018-01-01,nzt,target_year_delayed,2017,2022,no,"expired-replaced: old target year already reached, new target set"
+cisco-systems,2021-10-01,nzt,target_year_delayed,2022,2040,no,headline switch to net zero / long-term target
+compal-electronics,2024-05-01,nzt,base_year_changed,,2019,no,part of a target added or a field filled in on the same date (not a separate event)
+compal-electronics,2024-05-01,nzt,reduction_pct_changed,,90.0,no,part of a target added or a field filled in on the same date (not a separate event)
+compal-electronics,2024-05-01,nzt,status_changed,net zero | declaration / pledge,emissions reduction target | declaration / pledge,no,status label only (the target change itself is a separate event)
 fujitsu,2018-01-01,nzt,base_year_changed,,2013,no,part of target_added on the same date (not a separate event)
-fujitsu,2024-10-01,nzt,base_year_changed,2013,2020,yes,rebaselined 2013 -> 2020; confirm in report
 fujitsu,2018-01-01,nzt,reduction_pct_changed,,71.4,no,part of target_added on the same date (not a separate event)
 fujitsu,2024-10-01,nzt,ambition_reduced,71.4,50.0,no,not comparable: different base year and target year
 fujitsu,2018-01-01,nzt,status_changed,no target,emissions reduction target,no,part of target_added on the same date (not a separate event)
@@ -17,16 +93,265 @@ fujitsu,2016-01-01,nzt,base_year_changed,1990,2013,no,"expired-replaced: 2015 ta
 fujitsu,2018-01-01,nzt,base_year_changed,2013,,no,headline switch to net zero 2050
 fujitsu,2016-01-01,nzt,ambition_reduced,20.0,5.0,no,"expired-replaced: 2015 target achieved, new 2018 target"
 fujitsu,2018-01-01,nzt,reduction_pct_changed,5.0,,no,headline switch to net zero 2050
-fujitsu,2026-12-23,nzt,scope_changed,,1+2+3,no,field gap: scope only filled in the 2026-12-23 snapshot
-fujitsu,2026-12-24,nzt,scope_changed,1+2+3,,no,field gap: scope only filled in the 2026-12-23 snapshot
 fujitsu,2018-01-01,nzt,status_changed,emissions reduction target | achieved (self-declared),net zero | in corporate strategy,no,headline switch to net zero 2050
-fujitsu,2026-12-24,nzt,status_changed,net zero | in corporate strategy,net zero | ,no,status label only: empty in the 2026-12-24 snapshot
 fujitsu,2016-01-01,nzt,target_year_delayed,2015,2018,no,"expired-replaced: 2015 target achieved, new 2018 target"
 fujitsu,2018-01-01,nzt,target_year_delayed,2018,2050,no,headline switch to net zero 2050
 fujitsu,2023-09-01,nzt,target_year_advanced,2050,2040,yes,net zero brought forward 2050 -> 2040
-infineon,2021-09-01,nzt,base_year_changed,,2019,no,part of target_added on the same date (not a separate event)
-infineon,2021-09-01,nzt,reduction_pct_changed,,70.0,no,part of target_added on the same date (not a separate event)
-infineon,2021-09-01,nzt,target_added,,2025,yes,interim target added: -70% by 2025 vs 2019
-infineon,2026-12-23,nzt,scope_changed,,1+2,no,field gap: scope only filled in the 2026-12-23 snapshot
-infineon,2026-12-24,nzt,scope_changed,1+2,,no,field gap: scope only filled in the 2026-12-23 snapshot
-infineon,2026-12-24,nzt,status_changed,climate neutral | in corporate strategy,climate neutral | ,no,status label only: empty in the 2026-12-24 snapshot
+hewlett-packard-enterprise,2025-09-01,nzt,ambition_increased,55.0,70.0,yes,real change in NZT history: confirm in report
+hewlett-packard-enterprise,2016-01-01,nzt,status_changed,no target,other,no,status label only (the target change itself is a separate event)
+hewlett-packard-enterprise,2020-02-01,nzt,status_changed,other,no target,no,status label only (the target change itself is a separate event)
+hewlett-packard-enterprise,2016-01-01,nzt,target_added,,2025,yes,new target in NZT
+hewlett-packard-enterprise,2020-02-01,nzt,target_removed,2025,,yes,target dropped before its year: confirm in report
+hewlett-packard-enterprise,2022-04-01,nzt,target_year_delayed,2025,2030,yes,real change in NZT history: confirm in report
+hewlett-packard-enterprise,2016-01-01,nzt,base_year_changed,,2015,no,part of a target added or a field filled in on the same date (not a separate event)
+hewlett-packard-enterprise,2018-01-01,nzt,base_year_changed,2015,2016,no,"1-year shift: fiscal-year notation, not a real change"
+hewlett-packard-enterprise,2016-01-01,nzt,reduction_pct_changed,,25.0,no,part of a target added or a field filled in on the same date (not a separate event)
+hewlett-packard-enterprise,2018-01-01,nzt,ambition_increased,25.0,55.0,no,not comparable: base year or target year changed at the same time
+hewlett-packard-enterprise,2016-01-01,nzt,status_changed,no target | ,emissions reduction target | achieved (self-declared),no,status label only (the target change itself is a separate event)
+hewlett-packard-enterprise,2018-01-01,nzt,status_changed,emissions reduction target | achieved (self-declared),emissions reduction target | in corporate strategy,no,status label only (the target change itself is a separate event)
+hewlett-packard-enterprise,2022-04-01,nzt,status_changed,net zero | declaration / pledge,net zero | in corporate strategy,no,status label only (the target change itself is a separate event)
+hewlett-packard-enterprise,2020-02-01,nzt,target_year_delayed,2025,2050,no,oscillation: value reverts within 2 years (data artefact)
+hewlett-packard-enterprise,2021-02-01,nzt,target_year_advanced,2050,2025,no,oscillation: value reverts within 2 years (data artefact)
+hewlett-packard-enterprise,2022-04-01,nzt,target_year_advanced,2050,2040,yes,real change in NZT history: confirm in report
+hitachi,2016-01-01,nzt,base_year_changed,,2010,no,part of a target added or a field filled in on the same date (not a separate event)
+hitachi,2016-01-01,nzt,reduction_pct_changed,,50.0,no,part of a target added or a field filled in on the same date (not a separate event)
+hitachi,2024-10-01,nzt,reduction_pct_changed,50.0,,no,"field emptied: headline switch or field gap, not a weaker target"
+hitachi,2016-01-01,nzt,status_changed,no target,emissions reduction target,no,status label only (the target change itself is a separate event)
+hitachi,2024-10-01,nzt,status_changed,emissions reduction target,other,no,status label only (the target change itself is a separate event)
+hitachi,2016-01-01,nzt,target_added,,2030,yes,new target in NZT
+hitachi,2024-10-01,nzt,target_year_advanced,2030,2027,yes,real change in NZT history: confirm in report
+hitachi,2020-01-01,nzt,base_year_changed,2010,,no,"field emptied: headline switch or field gap, not a weaker target"
+hitachi,2016-01-01,nzt,reduction_pct_changed,,80.0,no,part of a target added or a field filled in on the same date (not a separate event)
+hitachi,2020-01-01,nzt,reduction_pct_changed,80.0,,no,"field emptied: headline switch or field gap, not a weaker target"
+hitachi,2016-01-01,nzt,status_changed,no target | in corporate strategy,emissions reduction target | in corporate strategy,no,status label only (the target change itself is a separate event)
+hitachi,2020-01-01,nzt,status_changed,emissions reduction target | in corporate strategy,net zero | in corporate strategy,no,status label only (the target change itself is a separate event)
+hitachi,2024-10-01,nzt,status_changed,carbon neutral(ity) | in corporate strategy,net zero | in corporate strategy,no,status label only (the target change itself is a separate event)
+hitachi,2016-01-01,nzt,target_added,,2050,yes,new target in NZT
+hon-hai-precision,2021-01-01,nzt,base_year_changed,,2020,no,part of a target added or a field filled in on the same date (not a separate event)
+hon-hai-precision,2021-01-01,nzt,reduction_pct_changed,,21.0,no,part of a target added or a field filled in on the same date (not a separate event)
+hon-hai-precision,2025-09-01,nzt,ambition_increased,21.0,42.0,no,"expired-replaced: old target year already reached, new target set"
+hon-hai-precision,2021-01-01,nzt,status_changed,no target,emissions reduction target,no,status label only (the target change itself is a separate event)
+hon-hai-precision,2021-01-01,nzt,target_added,,2025,yes,new target in NZT
+hon-hai-precision,2025-09-01,nzt,target_year_delayed,2025,2030,no,"expired-replaced: old target year already reached, new target set"
+hon-hai-precision,2016-01-01,nzt,base_year_changed,2010,2015,no,"expired-replaced: old target year already reached, new target set"
+hon-hai-precision,2019-01-01,nzt,base_year_changed,2015,2014,no,"1-year shift: fiscal-year notation, not a real change"
+hon-hai-precision,2020-02-01,nzt,base_year_changed,2014,,no,"field emptied: headline switch or field gap, not a weaker target"
+hon-hai-precision,2025-09-01,nzt,base_year_changed,,2020,no,part of a target added or a field filled in on the same date (not a separate event)
+hon-hai-precision,2016-01-01,nzt,ambition_reduced,24.5,24.0,no,"expired-replaced: old target year already reached, new target set"
+hon-hai-precision,2020-02-01,nzt,reduction_pct_changed,24.0,,no,"field emptied: headline switch or field gap, not a weaker target"
+hon-hai-precision,2016-01-01,nzt,status_changed,emissions reduction target | achieved (self-declared),emissions reduction target | in corporate strategy,no,status label only (the target change itself is a separate event)
+hon-hai-precision,2020-02-01,nzt,status_changed,emissions reduction target | in corporate strategy,net zero | declaration / pledge,no,status label only (the target change itself is a separate event)
+hon-hai-precision,2021-01-01,nzt,status_changed,net zero | declaration / pledge,net zero | in corporate strategy,no,status label only (the target change itself is a separate event)
+hon-hai-precision,2016-01-01,nzt,target_year_delayed,2015,2020,no,"expired-replaced: old target year already reached, new target set"
+hon-hai-precision,2020-02-01,nzt,target_year_delayed,2020,2050,no,"expired-replaced: old target year already reached, new target set"
+inventec,2021-12-01,nzt,base_year_changed,,2018,no,part of a target added or a field filled in on the same date (not a separate event)
+inventec,2024-01-01,nzt,base_year_changed,2018,2020,yes,rebaselined: confirm reason in report
+inventec,2021-12-01,nzt,reduction_pct_changed,,29.4,no,part of a target added or a field filled in on the same date (not a separate event)
+inventec,2024-01-01,nzt,ambition_reduced,29.4,16.8,no,not comparable: base year or target year changed at the same time
+inventec,2024-08-01,nzt,ambition_increased,16.8,42.0,no,"expired-replaced: old target year already reached, new target set"
+inventec,2021-12-01,nzt,status_changed,no target,emissions reduction target,no,status label only (the target change itself is a separate event)
+inventec,2021-12-01,nzt,target_added,,2025,yes,new target in NZT
+inventec,2024-01-01,nzt,target_year_advanced,2025,2024,no,"1-year shift: fiscal-year notation, not a real change"
+inventec,2024-08-01,nzt,target_year_delayed,2024,2030,no,"expired-replaced: old target year already reached, new target set"
+inventec,2021-12-01,nzt,base_year_changed,2015,2018,no,interim and end target have the same change (one row)
+inventec,2024-08-01,nzt,base_year_changed,2020,,no,"field emptied: headline switch or field gap, not a weaker target"
+inventec,2021-12-01,nzt,ambition_increased,37.5,50.4,no,not comparable: base year or target year changed at the same time
+inventec,2024-01-01,nzt,ambition_reduced,50.4,42.0,no,not comparable: base year or target year changed at the same time
+inventec,2024-08-01,nzt,reduction_pct_changed,42.0,,no,"field emptied: headline switch or field gap, not a weaker target"
+inventec,2024-08-01,nzt,status_changed,emissions reduction target | in corporate strategy,net zero | declaration / pledge,no,status label only (the target change itself is a separate event)
+inventec,2024-08-01,nzt,target_year_delayed,2030,2050,no,"expired-replaced: old target year already reached, new target set"
+jabil,2022-08-01,nzt,base_year_changed,2019,,no,"field emptied: headline switch or field gap, not a weaker target"
+jabil,2025-08-01,nzt,base_year_changed,,2019,no,part of a target added or a field filled in on the same date (not a separate event)
+jabil,2021-11-01,nzt,ambition_increased,45.0,50.0,yes,real change in NZT history: confirm in report
+jabil,2022-08-01,nzt,reduction_pct_changed,50.0,,no,"field emptied: headline switch or field gap, not a weaker target"
+jabil,2022-08-01,nzt,status_changed,emissions reduction target | in corporate strategy,carbon neutral(ity) | in corporate strategy,no,status label only (the target change itself is a separate event)
+jabil,2022-08-01,nzt,target_year_delayed,2030,2045,no,headline switch to net zero / long-term target
+lenovo,2024-09-01,nzt,base_year_changed,,2019,no,part of a target added or a field filled in on the same date (not a separate event)
+lenovo,2025-09-01,nzt,base_year_changed,2019,2018,no,"1-year shift: fiscal-year notation, not a real change"
+lenovo,2024-09-01,nzt,reduction_pct_changed,,50.0,no,part of a target added or a field filled in on the same date (not a separate event)
+lenovo,2022-01-01,nzt,status_changed,no target,other,no,status label only (the target change itself is a separate event)
+lenovo,2024-09-01,nzt,status_changed,other,emissions reduction target,no,status label only (the target change itself is a separate event)
+lenovo,2022-01-01,nzt,target_added,,2026,yes,new target in NZT
+lenovo,2024-09-01,nzt,target_year_delayed,2026,2030,yes,real change in NZT history: confirm in report
+lenovo,2021-01-01,nzt,base_year_changed,2009,2019,no,"expired-replaced: old target year already reached, new target set"
+lenovo,2022-01-01,nzt,base_year_changed,2019,,no,"field emptied: headline switch or field gap, not a weaker target"
+lenovo,2025-09-01,nzt,base_year_changed,,2018,no,part of a target added or a field filled in on the same date (not a separate event)
+lenovo,2021-01-01,nzt,ambition_increased,40.0,50.0,no,"expired-replaced: old target year already reached, new target set"
+lenovo,2022-01-01,nzt,reduction_pct_changed,50.0,,no,"field emptied: headline switch or field gap, not a weaker target"
+lenovo,2022-01-01,nzt,status_changed,emissions reduction target | in corporate strategy,net zero | proposed / in discussion,no,status label only (the target change itself is a separate event)
+lenovo,2023-01-01,nzt,status_changed,net zero | proposed / in discussion,net zero | declaration / pledge,no,status label only (the target change itself is a separate event)
+lenovo,2025-09-01,nzt,status_changed,net zero | declaration / pledge,net zero | in corporate strategy,no,status label only (the target change itself is a separate event)
+lenovo,2021-01-01,nzt,target_year_delayed,2020,2030,no,"expired-replaced: old target year already reached, new target set"
+lenovo,2022-01-01,nzt,target_year_delayed,2030,2050,no,headline switch to net zero / long-term target
+microsoft,2017-07-01,nzt,base_year_changed,,2009,no,part of a target added or a field filled in on the same date (not a separate event)
+microsoft,2019-08-01,nzt,base_year_changed,2009,,no,"field emptied: headline switch or field gap, not a weaker target"
+microsoft,2017-07-01,nzt,reduction_pct_changed,,75.0,no,part of a target added or a field filled in on the same date (not a separate event)
+microsoft,2019-08-01,nzt,reduction_pct_changed,75.0,,no,"field emptied: headline switch or field gap, not a weaker target"
+microsoft,2017-07-01,nzt,status_changed,no target,emissions reduction target,no,status label only (the target change itself is a separate event)
+microsoft,2019-08-01,nzt,status_changed,emissions reduction target,net zero or similar,no,status label only (the target change itself is a separate event)
+microsoft,2017-07-01,nzt,target_added,,2017,no,target year already reached when added (historic target)
+microsoft,2018-07-01,nzt,target_year_delayed,2017,2030,no,"expired-replaced: old target year already reached, new target set"
+microsoft,2019-08-01,nzt,target_year_advanced,2030,2025,no,"expired-replaced: old target year already reached, new target set"
+microsoft,2017-07-01,nzt,status_changed,carbon neutral(ity) | achieved (self-declared),carbon neutral(ity) | in corporate strategy,no,status label only (the target change itself is a separate event)
+microsoft,2019-08-01,nzt,status_changed,carbon neutral(ity) | in corporate strategy,carbon negative | in corporate strategy,no,status label only (the target change itself is a separate event)
+microsoft,2015-07-01,nzt,target_year_delayed,2015,2016,no,"expired-replaced: old target year already reached, new target set"
+microsoft,2016-07-01,nzt,target_year_delayed,2016,2017,no,"expired-replaced: old target year already reached, new target set"
+microsoft,2017-07-01,nzt,target_year_delayed,2017,2018,no,"expired-replaced: old target year already reached, new target set"
+microsoft,2018-07-01,nzt,target_year_delayed,2018,2019,no,"expired-replaced: old target year already reached, new target set"
+microsoft,2019-08-01,nzt,target_year_delayed,2019,2050,no,"expired-replaced: old target year already reached, new target set"
+microsoft,2020-08-01,nzt,target_year_advanced,2050,2030,yes,real change in NZT history: confirm in report
+nec,2021-03-01,nzt,base_year_changed,,2018,no,part of a target added or a field filled in on the same date (not a separate event)
+nec,2024-02-01,nzt,base_year_changed,2018,2021,yes,rebaselined: confirm reason in report
+nec,2021-03-01,nzt,reduction_pct_changed,,55.0,no,part of a target added or a field filled in on the same date (not a separate event)
+nec,2024-02-01,nzt,ambition_reduced,55.0,50.0,no,not comparable: base year or target year changed at the same time
+nec,2021-03-01,nzt,target_added,,2031,yes,new target in NZT
+nec,2025-09-01,nzt,base_year_changed,,2021,no,part of a target added or a field filled in on the same date (not a separate event)
+nec,2024-02-01,nzt,target_year_advanced,2050,2040,yes,real change in NZT history: confirm in report
+nec,2025-09-01,nzt,target_year_delayed,2040,2041,no,"1-year shift: fiscal-year notation, not a real change"
+nvidia,2024-10-01,nzt,target_added,,2026,yes,new target in NZT
+nvidia,2016-02-01,nzt,base_year_changed,2013,2014,no,"1-year shift: fiscal-year notation, not a real change"
+nvidia,2020-02-01,nzt,base_year_changed,2014,2019,no,"expired-replaced: old target year already reached, new target set"
+nvidia,2021-11-01,nzt,base_year_changed,2019,,no,"field emptied: headline switch or field gap, not a weaker target"
+nvidia,2023-06-01,nzt,base_year_changed,,2019,no,part of a target added or a field filled in on the same date (not a separate event)
+nvidia,2020-02-01,nzt,ambition_increased,15.0,25.0,no,"expired-replaced: old target year already reached, new target set"
+nvidia,2021-11-01,nzt,ambition_increased,25.0,100.0,yes,25% -> 100%: may be a renewable-electricity goal read as reduction; confirm in report
+nvidia,2024-10-01,nzt,ambition_reduced,100.0,50.0,no,not comparable: base year or target year changed at the same time
+nvidia,2016-02-01,nzt,status_changed,emissions intensity target | in corporate strategy,emissions intensity target | achieved (self-declared),no,status label only (the target change itself is a separate event)
+nvidia,2020-02-01,nzt,status_changed,emissions intensity target | achieved (self-declared),emissions reduction target | in corporate strategy,no,status label only (the target change itself is a separate event)
+nvidia,2016-02-01,nzt,target_year_delayed,2019,2020,no,"1-year shift: fiscal-year notation, not a real change"
+nvidia,2020-02-01,nzt,target_year_delayed,2020,2025,no,"expired-replaced: old target year already reached, new target set"
+nvidia,2024-10-01,nzt,target_year_delayed,2025,2030,yes,real change in NZT history: confirm in report
+paypal,2020-01-01,nzt,base_year_changed,,2000,no,part of a target added or a field filled in on the same date (not a separate event)
+paypal,2021-11-01,nzt,base_year_changed,2000,2019,yes,rebaselined: confirm reason in report
+paypal,2020-01-01,nzt,reduction_pct_changed,,25.0,no,part of a target added or a field filled in on the same date (not a separate event)
+paypal,2020-01-01,nzt,status_changed,no target,emissions reduction target,no,status label only (the target change itself is a separate event)
+paypal,2020-01-01,nzt,target_added,,2025,yes,new target in NZT
+paypal,2021-11-01,nzt,base_year_changed,,2019,no,part of a target added or a field filled in on the same date (not a separate event)
+paypal,2020-01-01,nzt,status_changed,no target | in corporate strategy,net zero | in corporate strategy,no,status label only (the target change itself is a separate event)
+paypal,2020-01-01,nzt,target_added,,2040,yes,new target in NZT
+pegatron,2021-12-01,nzt,base_year_changed,,2009,no,part of a target added or a field filled in on the same date (not a separate event)
+pegatron,2021-12-01,nzt,reduction_pct_changed,,42.0,no,part of a target added or a field filled in on the same date (not a separate event)
+pegatron,2021-12-01,nzt,status_changed,no target,emissions reduction target,no,status label only (the target change itself is a separate event)
+pegatron,2021-12-01,nzt,target_added,,2030,yes,new target in NZT
+pegatron,2021-12-01,nzt,base_year_changed,2009,,no,"field emptied: headline switch or field gap, not a weaker target"
+pegatron,2021-12-01,nzt,reduction_pct_changed,21.0,,no,"field emptied: headline switch or field gap, not a weaker target"
+pegatron,2021-12-01,nzt,status_changed,emissions reduction target | achieved (self-declared),net zero | declaration / pledge,no,status label only (the target change itself is a separate event)
+pegatron,2021-12-01,nzt,target_year_delayed,2020,2050,no,"expired-replaced: old target year already reached, new target set"
+qualcomm-incorporated,2021-11-01,nzt,base_year_changed,,2020,no,part of a target added or a field filled in on the same date (not a separate event)
+qualcomm-incorporated,2021-11-01,nzt,reduction_pct_changed,,50.0,no,part of a target added or a field filled in on the same date (not a separate event)
+qualcomm-incorporated,2021-01-01,nzt,status_changed,no target,other,no,status label only (the target change itself is a separate event)
+qualcomm-incorporated,2021-01-01,nzt,target_added,,2030,yes,new target in NZT
+qualcomm-incorporated,2021-01-01,nzt,base_year_changed,2014,,no,"field emptied: headline switch or field gap, not a weaker target"
+qualcomm-incorporated,2025-09-01,nzt,base_year_changed,,2020,no,part of a target added or a field filled in on the same date (not a separate event)
+qualcomm-incorporated,2021-01-01,nzt,reduction_pct_changed,30.0,,no,"field emptied: headline switch or field gap, not a weaker target"
+qualcomm-incorporated,2021-01-01,nzt,status_changed,emissions reduction target | in corporate strategy,net zero | in corporate strategy,no,status label only (the target change itself is a separate event)
+qualcomm-incorporated,2021-01-01,nzt,target_year_delayed,2025,2040,no,headline switch to net zero / long-term target
+quanta-computer,2021-12-01,nzt,base_year_changed,,2022,no,part of a target added or a field filled in on the same date (not a separate event)
+quanta-computer,2025-05-01,nzt,base_year_changed,2022,,no,"field emptied: headline switch or field gap, not a weaker target"
+quanta-computer,2021-12-01,nzt,reduction_pct_changed,,42.0,no,part of a target added or a field filled in on the same date (not a separate event)
+quanta-computer,2025-05-01,nzt,reduction_pct_changed,42.0,,no,"field emptied: headline switch or field gap, not a weaker target"
+quanta-computer,2021-12-01,nzt,status_changed,no target,emissions reduction target,no,status label only (the target change itself is a separate event)
+quanta-computer,2025-05-01,nzt,status_changed,emissions reduction target,no target,no,status label only (the target change itself is a separate event)
+quanta-computer,2021-12-01,nzt,target_added,,2030,yes,new target in NZT
+quanta-computer,2025-05-01,nzt,base_year_changed,,2022,no,part of a target added or a field filled in on the same date (not a separate event)
+quanta-computer,2021-12-01,nzt,status_changed,no target | ,carbon neutral(ity) | declaration / pledge,no,status label only (the target change itself is a separate event)
+quanta-computer,2024-10-01,nzt,status_changed,carbon neutral(ity) | declaration / pledge,carbon neutral(ity) | in corporate strategy,no,status label only (the target change itself is a separate event)
+quanta-computer,2021-12-01,nzt,target_added,,2050,yes,new target in NZT
+quanta-computer,2025-05-01,nzt,target_year_advanced,2050,2030,yes,real change in NZT history: confirm in report
+salesforcecom,2017-05-01,nzt,base_year_changed,,2018,no,part of a target added or a field filled in on the same date (not a separate event)
+salesforcecom,2017-05-01,nzt,reduction_pct_changed,,50.0,no,part of a target added or a field filled in on the same date (not a separate event)
+salesforcecom,2015-12-01,nzt,status_changed,no target,other,no,status label only (the target change itself is a separate event)
+salesforcecom,2017-05-01,nzt,status_changed,other,emissions reduction target,no,status label only (the target change itself is a separate event)
+salesforcecom,2015-12-01,nzt,target_added,,2022,no,"same target reappears in NZT (data gap, not a new target)"
+salesforcecom,2017-05-01,nzt,target_year_delayed,2022,2030,yes,real change in NZT history: confirm in report
+salesforcecom,2024-10-01,nzt,target_year_delayed,2030,2031,no,"1-year shift: fiscal-year notation, not a real change"
+salesforcecom,2015-10-01,nzt,status_changed,no target | ,other | declaration / pledge,no,status label only (the target change itself is a separate event)
+salesforcecom,2015-12-01,nzt,status_changed,other | declaration / pledge,net zero | declaration / pledge,no,status label only (the target change itself is a separate event)
+salesforcecom,2017-05-01,nzt,status_changed,net zero | declaration / pledge,net zero | achieved (externally validated),no,status label only (the target change itself is a separate event)
+salesforcecom,2022-06-01,nzt,status_changed,net zero | achieved (self-declared),net zero | achieved (externally validated),no,status label only (the target change itself is a separate event)
+salesforcecom,2015-10-01,nzt,target_added,,2022,yes,new target in NZT
+salesforcecom,2015-12-01,nzt,target_year_delayed,2022,2050,no,headline switch to net zero / long-term target
+sap,2017-01-01,nzt,base_year_changed,,2016,no,part of a target added or a field filled in on the same date (not a separate event)
+sap,2022-02-01,nzt,base_year_changed,2016,,no,"field emptied: headline switch or field gap, not a weaker target"
+sap,2017-01-01,nzt,reduction_pct_changed,,85.0,no,part of a target added or a field filled in on the same date (not a separate event)
+sap,2022-02-01,nzt,reduction_pct_changed,85.0,,no,"field emptied: headline switch or field gap, not a weaker target"
+sap,2017-01-01,nzt,status_changed,no target,emissions reduction target,no,status label only (the target change itself is a separate event)
+sap,2022-02-01,nzt,status_changed,emissions reduction target,other,no,status label only (the target change itself is a separate event)
+sap,2017-01-01,nzt,target_added,,2050,yes,new target in NZT
+sap,2022-02-01,nzt,target_year_advanced,2050,2023,yes,NZT swaps interim/end; real change: net zero brought forward 2050 -> 2030 (confirm in report)
+sap,2016-01-01,nzt,status_changed,no target | in corporate strategy,other | in corporate strategy,no,status label only (the target change itself is a separate event)
+sap,2017-01-01,nzt,status_changed,other | in corporate strategy,carbon neutral(ity) | in corporate strategy,no,status label only (the target change itself is a separate event)
+sap,2021-01-01,nzt,status_changed,carbon neutral(ity) | in corporate strategy,net zero | in corporate strategy,no,status label only (the target change itself is a separate event)
+sap,2022-02-01,nzt,status_changed,net zero | in corporate strategy,net zero | declaration / pledge,no,status label only (the target change itself is a separate event)
+sap,2016-01-01,nzt,target_added,,2020,yes,new target in NZT
+sap,2017-01-01,nzt,target_year_delayed,2020,2025,yes,real change in NZT history: confirm in report
+sap,2021-01-01,nzt,target_year_advanced,2025,2023,yes,real change in NZT history: confirm in report
+sap,2022-02-01,nzt,target_year_delayed,2023,2030,no,NZT swaps interim/end target (see row above)
+sharp,2021-11-01,nzt,base_year_changed,2018,2021,yes,rebaselined: confirm reason in report
+sharp,2021-11-01,nzt,ambition_increased,33.0,42.5,no,not comparable: base year or target year changed at the same time
+sharp,2024-10-01,nzt,ambition_increased,42.5,44.4,no,not comparable: base year or target year changed at the same time
+sharp,2021-11-01,nzt,target_year_advanced,2031,2030,no,"1-year shift: fiscal-year notation, not a real change"
+sharp,2024-10-01,nzt,target_year_advanced,2030,2025,yes,real change in NZT history: confirm in report
+tata-consultancy-services,2021-11-01,nzt,base_year_changed,2016,,no,"field emptied: headline switch or field gap, not a weaker target"
+tata-consultancy-services,2021-11-01,nzt,reduction_pct_changed,70.0,,no,"field emptied: headline switch or field gap, not a weaker target"
+tata-consultancy-services,2024-10-01,nzt,reduction_pct_changed,,90.0,no,part of a target added or a field filled in on the same date (not a separate event)
+tata-consultancy-services,2025-08-01,nzt,ambition_reduced,90.0,70.0,no,not comparable: base year or target year changed at the same time
+tata-consultancy-services,2024-10-01,nzt,status_changed,no target,emissions reduction target,no,status label only (the target change itself is a separate event)
+tata-consultancy-services,2021-11-01,nzt,target_removed,2025,,yes,target dropped before its year: confirm in report
+tata-consultancy-services,2024-10-01,nzt,target_added,,2030,yes,new target in NZT
+tata-consultancy-services,2025-08-01,nzt,target_year_advanced,2030,2025,yes,real change in NZT history: confirm in report
+tata-consultancy-services,2025-08-01,nzt,base_year_changed,2020,2016,yes,rebaselined: confirm reason in report
+tata-consultancy-services,2024-10-01,nzt,reduction_pct_changed,,35.0,no,part of a target added or a field filled in on the same date (not a separate event)
+tata-consultancy-services,2025-08-01,nzt,reduction_pct_changed,35.0,,no,"field emptied: headline switch or field gap, not a weaker target"
+tata-consultancy-services,2024-10-01,nzt,status_changed,net zero | in corporate strategy,emissions reduction target | in corporate strategy,no,oscillation: value reverts within 2 years (data artefact)
+tata-consultancy-services,2025-08-01,nzt,status_changed,emissions reduction target | in corporate strategy,net zero | in corporate strategy,no,oscillation: value reverts within 2 years (data artefact)
+tata-consultancy-services,2024-10-01,nzt,target_year_delayed,2030,2034,no,oscillation: value reverts within 2 years (data artefact)
+tata-consultancy-services,2025-08-01,nzt,target_year_advanced,2034,2030,no,oscillation: value reverts within 2 years (data artefact)
+td-synnex,2023-04-01,nzt,base_year_changed,,2022,no,part of a target added or a field filled in on the same date (not a separate event)
+td-synnex,2026-01-01,nzt,base_year_changed,2022,,no,"field emptied: headline switch or field gap, not a weaker target"
+td-synnex,2023-04-01,nzt,reduction_pct_changed,,42.0,no,part of a target added or a field filled in on the same date (not a separate event)
+td-synnex,2023-04-01,nzt,status_changed,no target,emissions reduction target,no,status label only (the target change itself is a separate event)
+td-synnex,2023-04-01,nzt,target_added,,2030,yes,new target in NZT
+td-synnex,2023-04-01,nzt,status_changed,net zero | in corporate strategy,net zero | declaration / pledge,no,oscillation: value reverts within 2 years (data artefact)
+td-synnex,2024-06-01,nzt,status_changed,net zero | declaration / pledge,net zero | in corporate strategy,no,oscillation: value reverts within 2 years (data artefact)
+td-synnex,2021-11-01,nzt,target_added,,2045,yes,new target in NZT
+tencent,2024-10-01,nzt,status_changed,no target,net zero or similar,no,status label only (the target change itself is a separate event)
+tencent,2024-10-01,nzt,target_added,,2030,no,"same target reappears in NZT (data gap, not a new target)"
+tencent,2020-01-01,nzt,status_changed,no target | ,carbon neutral(ity) | in corporate strategy,no,status label only (the target change itself is a separate event)
+tencent,2021-02-01,nzt,status_changed,carbon neutral(ity) | in corporate strategy,carbon neutral(ity) | proposed / in discussion,no,status label only (the target change itself is a separate event)
+tencent,2024-10-01,nzt,status_changed,carbon neutral(ity) | in corporate strategy,net zero | in corporate strategy,no,status label only (the target change itself is a separate event)
+tencent,2020-01-01,nzt,target_added,,2030,yes,new target in NZT
+tencent,2024-10-01,nzt,target_year_delayed,2030,2050,no,headline switch to net zero / long-term target
+tsmc,2020-02-01,nzt,base_year_changed,,2010,no,part of a target added or a field filled in on the same date (not a separate event)
+tsmc,2021-01-01,nzt,base_year_changed,2010,,no,"field emptied: headline switch or field gap, not a weaker target"
+tsmc,2023-07-01,nzt,base_year_changed,,2020,no,part of a target added or a field filled in on the same date (not a separate event)
+tsmc,2020-02-01,nzt,reduction_pct_changed,,20.0,no,part of a target added or a field filled in on the same date (not a separate event)
+tsmc,2021-01-01,nzt,reduction_pct_changed,20.0,,no,"field emptied: headline switch or field gap, not a weaker target"
+tsmc,2020-02-01,nzt,status_changed,no target,emissions intensity target,no,oscillation: value reverts within 2 years (data artefact)
+tsmc,2021-01-01,nzt,status_changed,emissions intensity target,no target,no,oscillation: value reverts within 2 years (data artefact)
+tsmc,2021-12-01,nzt,status_changed,no target,other,no,status label only (the target change itself is a separate event)
+tsmc,2020-02-01,nzt,target_added,,2021,yes,new target in NZT
+tsmc,2021-01-01,nzt,target_removed,2021,,no,target expired or achieved
+tsmc,2021-12-01,nzt,target_added,,2030,yes,new target in NZT
+tsmc,2015-02-01,nzt,base_year_changed,,2010,no,part of a target added or a field filled in on the same date (not a separate event)
+tsmc,2015-02-01,nzt,reduction_pct_changed,,20.0,no,part of a target added or a field filled in on the same date (not a separate event)
+tsmc,2016-01-01,nzt,ambition_reduced,20.0,18.0,yes,real change in NZT history: confirm in report
+tsmc,2019-01-01,nzt,ambition_increased,18.0,40.0,no,not comparable: base year or target year changed at the same time
+tsmc,2021-01-01,nzt,reduction_pct_changed,40.0,,no,"field emptied: headline switch or field gap, not a weaker target"
+tsmc,2015-02-01,nzt,status_changed,no target | ,emissions reduction target | in corporate strategy,no,status label only (the target change itself is a separate event)
+tsmc,2016-01-01,nzt,status_changed,emissions reduction target | in corporate strategy,emissions intensity target | in corporate strategy,no,status label only (the target change itself is a separate event)
+tsmc,2021-01-01,nzt,status_changed,emissions intensity target | in corporate strategy,net zero | in corporate strategy,no,status label only (the target change itself is a separate event)
+tsmc,2015-02-01,nzt,target_added,,2020,yes,new target in NZT
+tsmc,2019-01-01,nzt,target_year_delayed,2020,2030,yes,real change in NZT history: confirm in report
+tsmc,2021-01-01,nzt,target_year_delayed,2030,2050,no,headline switch to net zero / long-term target
+uber-technologies,2022-04-01,nzt,base_year_changed,,2021,no,part of a target added or a field filled in on the same date (not a separate event)
+uber-technologies,2022-04-01,nzt,reduction_pct_changed,,42.0,no,part of a target added or a field filled in on the same date (not a separate event)
+uber-technologies,2021-10-01,nzt,status_changed,,net zero or similar,no,status label only (the target change itself is a separate event)
+uber-technologies,2022-04-01,nzt,status_changed,net zero or similar,emissions reduction target,no,status label only (the target change itself is a separate event)
+uber-technologies,2021-10-01,nzt,target_added,,2030,yes,new target in NZT
+uber-technologies,2021-10-01,nzt,status_changed,net zero | declaration / pledge,net zero | in corporate strategy,no,status label only (the target change itself is a separate event)
+visa,2021-05-01,nzt,status_changed,no target | ,net zero | declaration / pledge,no,status label only (the target change itself is a separate event)
+visa,2024-10-01,nzt,status_changed,net zero | declaration / pledge,net zero | in corporate strategy,no,oscillation: value reverts within 2 years (data artefact)
+visa,2025-09-01,nzt,status_changed,net zero | in corporate strategy,net zero | declaration / pledge,no,oscillation: value reverts within 2 years (data artefact)
+visa,2021-05-01,nzt,target_added,,2040,yes,new target in NZT
+wistron,2024-05-01,nzt,status_changed,net zero | declaration / pledge,net zero | in corporate strategy,no,status label only (the target change itself is a separate event)
