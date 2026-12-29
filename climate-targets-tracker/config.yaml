@@ -5,7 +5,7 @@ project:
 panel:
   sectors: [tech]
   sector_keywords:
-    tech: ["software", "technology hardware", "semiconductor", "telecommunication"]
+    tech: ["software", "technology hardware", "semiconductor"]
   pilot_size: 3
 
 matching:
@@ -38,6 +38,8 @@ extraction:
   prompt_version: v2
   max_pages: 12
   keywords: ["scope 1", "scope 2", "scope 3", "tco2e", "co2e", "ghg emissions", "market-based", "location-based"]
+  # titles of full GHG inventory tables: these pages are always sent, on top of max_pages
+  inventory_titles: ["ghg emissions report based on ghg protocol"]
 
 restatement:
   ignore_below: 0.005
